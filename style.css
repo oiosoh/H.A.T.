@@ -138,3 +138,8 @@
 .brochure-scene{transform:translateY(-24px)}
 .intro-caption{bottom:30px}
 @media(max-width:760px){.brochure-scene{transform:translateY(-32px)}.intro-caption{bottom:72px;left:0;right:0;text-align:center;letter-spacing:1px}}
+.footer-meta{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid #2b365a;padding-top:13px;color:#8794b5;font-size:9px}
+.footer-meta p{margin:0;color:#aeb9d8;font-size:9px}
+.footer-meta strong{color:#d2d9ff;letter-spacing:.5px}
+.footer-meta small{color:#7f8bad;font-size:9px}
+@media(max-width:760px){.footer-meta{align-items:flex-start;flex-direction:column;gap:4px}}
