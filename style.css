@@ -130,6 +130,7 @@
 .survey-gallery{grid-template-columns:repeat(2,minmax(0,1fr));}
 .survey-gallery .activity-photo{aspect-ratio:4/3;}
 .survey-case-results{display:grid;gap:18px;margin:0 0 24px;}
+@media(min-width:1200px){.survey-case-results{grid-template-columns:repeat(2,minmax(0,1fr));}.survey-case-results .survey-case-block{grid-column:auto;grid-template-columns:minmax(0,1fr);align-items:stretch;}}
 @media(min-width:761px){.activity-card{align-self:start;}.activity-gallery{height:auto;grid-auto-rows:auto;}.survey-gallery{grid-template-columns:repeat(3,minmax(0,1fr));}}
 @media(max-width:480px){.activity-gallery{padding:6px;gap:6px;}.survey-gallery{grid-template-columns:repeat(2,minmax(0,1fr));}}
 .closing .mobile-break{display:none}
