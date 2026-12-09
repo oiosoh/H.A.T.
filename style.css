@@ -137,4 +137,4 @@
 @media(max-width:760px){.closing .mobile-break{display:block}}
 .brochure-scene{transform:translateY(-24px)}
 .intro-caption{bottom:30px}
-@media(max-width:760px){.brochure-scene{transform:translateY(-32px)}.intro-caption{bottom:44px;left:0;right:0;text-align:center;letter-spacing:1px}}
+@media(max-width:760px){.brochure-scene{transform:translateY(-32px)}.intro-caption{bottom:72px;left:0;right:0;text-align:center;letter-spacing:1px}}
