@@ -133,5 +133,6 @@
 @media(max-width:480px){.activity-gallery{padding:6px;gap:6px;}.survey-gallery{grid-template-columns:repeat(2,minmax(0,1fr));}}
 .closing .mobile-break{display:none}
 @media(max-width:760px){.closing .mobile-break{display:block}}
+.brochure-scene{transform:translateY(-24px)}
 .intro-caption{bottom:30px}
-@media(max-width:760px){.intro-caption{bottom:40px;left:6%;right:34%;text-align:center;letter-spacing:1px}}
+@media(max-width:760px){.brochure-scene{transform:translateY(-32px)}.intro-caption{bottom:44px;left:0;right:0;text-align:center;letter-spacing:1px}}
